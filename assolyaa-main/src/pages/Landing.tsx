@@ -9,7 +9,7 @@ import { socialLinks, whatsappLink } from "@/lib/site";
 /** One card per menu section — same list as the burger menu, nothing missing. */
 const cardImages: Record<string, string> = {
   "/about": assetUrl("images/cards/about.jpg"),
-  "/order": assetUrl("images/events/photo-artist-at-work.jpg"),
+  "/order": assetUrl("images/cards/order.jpg"),
   "/gallery": assetUrl("images/cards/gallery.jpg"),
   "/advertising": assetUrl("images/advertising/card-collaboration.jpg"),
   "/exhibitions": assetUrl("images/exhibitions/hero-room.jpg"),
