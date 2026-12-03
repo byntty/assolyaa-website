@@ -1,4 +1,4 @@
-import { useRef, type MouseEvent } from "react";
+import type { MouseEvent } from "react";
 import { FadeIn } from "@/components/FadeIn";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
@@ -7,8 +7,6 @@ import { whatsappLink } from "@/lib/site";
 import {
   ArrowRight,
   CalendarClock,
-  ChevronLeft,
-  ChevronRight,
   FileBadge,
   Globe,
   Play,
@@ -75,47 +73,40 @@ const included = [
   },
 ];
 
-const previewWorks = [
-  "artwork-10.jpg",
-  "artwork-11.jpg",
-  "artwork-14.jpg",
-  "artwork-09.jpg",
-];
-
 /* Portfolio of hand-painted carpet works (moved here from the advertising page). */
 const portfolioWorks = [
   {
-    file: "collab-art-01.png",
+    file: "collab-art-01.jpg",
     alt: "Портрет на ковре — авторская работа Ассоль",
     caption: "Портрет на ковре",
   },
   {
-    file: "collab-art-03.png",
+    file: "collab-art-03.jpg",
     alt: "Портрет женщины, написанный на ковре вручную",
     caption: "Женский портрет",
   },
   {
-    file: "collab-art-02.png",
+    file: "collab-art-02.jpg",
     alt: "Портрет мужчины на ковре с фирменным орнаментом",
     caption: "Мужской портрет с орнаментом",
   },
   {
-    file: "collab-art-05.png",
+    file: "collab-art-05.jpg",
     alt: "Картина на ковре: барс",
     caption: "Барс",
   },
   {
-    file: "collab-art-04.png",
+    file: "collab-art-04.jpg",
     alt: "Картина на ковре: самец оленя",
     caption: "Олень",
   },
   {
-    file: "collab-art-07.png",
+    file: "collab-art-07.jpg",
     alt: "Портрет Елены Рыбакиной на ковре",
     caption: "Портрет - Елена Рыбакина",
   },
   {
-    file: "collab-art-06.png",
+    file: "collab-art-06.jpg",
     alt: "Пейзаж, написанный на ковре",
     caption: "Пейзаж",
   },
@@ -127,14 +118,6 @@ const portfolioWorks = [
 ];
 
 export default function Order() {
-  const examplesRef = useRef<HTMLDivElement>(null);
-
-  const scrollExamples = (direction: number) => {
-    const el = examplesRef.current;
-    if (!el) return;
-    el.scrollBy({ left: direction * el.clientWidth * 0.8, behavior: "smooth" });
-  };
-
   // HashRouter reads a plain `#contact` as the /contact route, so the anchor
   // must scroll programmatically instead of navigating away (see Advertising).
   const jumpToContact = (event: MouseEvent<HTMLAnchorElement>) => {
@@ -238,56 +221,6 @@ export default function Order() {
               </div>
             </div>
           </FadeIn>
-        </div>
-      </section>
-
-      {/* ─── Examples ─── */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
-        <div className="mx-auto max-w-[1400px]">
-          <FadeIn>
-            <div className="flex items-end justify-between gap-6">
-              <h2 className="font-serif text-3xl font-light text-foreground md:text-5xl">
-                Примеры работ <span className="italic">под заказ</span>
-              </h2>
-              <div className="flex shrink-0 gap-3">
-                <button
-                  onClick={() => scrollExamples(-1)}
-                  aria-label="Предыдущие работы"
-                  className="flex size-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-foreground hover:text-foreground"
-                >
-                  <ChevronLeft className="size-4" strokeWidth={1.25} />
-                </button>
-                <button
-                  onClick={() => scrollExamples(1)}
-                  aria-label="Следующие работы"
-                  className="flex size-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-foreground hover:text-foreground"
-                >
-                  <ChevronRight className="size-4" strokeWidth={1.25} />
-                </button>
-              </div>
-            </div>
-          </FadeIn>
-
-          <div
-            ref={examplesRef}
-            className="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2"
-          >
-            {previewWorks.map((file, i) => (
-              <div
-                key={file}
-                className="w-[75%] shrink-0 snap-start sm:w-[46%] lg:w-[calc(30%-12px)]"
-              >
-                <div className="aspect-[4/5] overflow-hidden rounded-2xl bg-parchment">
-                  <img
-                    src={IMG(file)}
-                    alt={`Картина на ковре — пример работы под заказ ${i + 1}`}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out hover:scale-105"
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
