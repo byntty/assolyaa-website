@@ -82,6 +82,50 @@ const previewWorks = [
   "artwork-09.jpg",
 ];
 
+/* Portfolio of hand-painted carpet works (moved here from the advertising page). */
+const portfolioWorks = [
+  {
+    file: "collab-art-01.png",
+    alt: "Портрет на ковре — авторская работа Ассоль",
+    caption: "Портрет на ковре",
+  },
+  {
+    file: "collab-art-03.png",
+    alt: "Портрет женщины, написанный на ковре вручную",
+    caption: "Женский портрет",
+  },
+  {
+    file: "collab-art-02.png",
+    alt: "Портрет мужчины на ковре с фирменным орнаментом",
+    caption: "Мужской портрет с орнаментом",
+  },
+  {
+    file: "collab-art-05.png",
+    alt: "Картина на ковре: барс",
+    caption: "Барс",
+  },
+  {
+    file: "collab-art-04.png",
+    alt: "Картина на ковре: самец оленя",
+    caption: "Олень",
+  },
+  {
+    file: "collab-art-07.png",
+    alt: "Портрет Елены Рыбакиной на ковре",
+    caption: "Портрет - Елена Рыбакина",
+  },
+  {
+    file: "collab-art-06.png",
+    alt: "Пейзаж, написанный на ковре",
+    caption: "Пейзаж",
+  },
+  {
+    file: "collab-art-08.jpg",
+    alt: "Портрет Михаила Шайдарова на ковре в раме",
+    caption: "Портрет - Михаил Шайдаров",
+  },
+];
+
 export default function Order() {
   const examplesRef = useRef<HTMLDivElement>(null);
 
@@ -242,6 +286,64 @@ export default function Order() {
                   />
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Portfolio ─── */}
+      <section
+        id="portfolio"
+        className="border-t border-border/50 px-6 py-20 lg:px-12"
+      >
+        <div className="mx-auto max-w-[1400px]">
+          <FadeIn>
+            <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
+              Портфолио
+            </p>
+            <h2 className="mt-5 max-w-3xl font-serif text-3xl font-light leading-snug text-foreground md:text-5xl">
+              Примеры работ, написанных на ковре вручную
+            </h2>
+            <p className="mt-6 max-w-2xl font-sans text-sm leading-[1.9] text-muted-foreground">
+              Серии «Женщины Великой степи», Qazaq Content и Modern Nomads;
+              авторские картины на заказ для компаний, брендов и частных
+              клиентов.
+            </p>
+          </FadeIn>
+
+          <div className="mt-14 grid grid-cols-2 gap-x-5 gap-y-12 md:mt-20 md:grid-cols-4 md:gap-x-6">
+            {portfolioWorks.map((art, i) => (
+              <FadeIn
+                key={art.file}
+                delay={(i % 4) * 0.06}
+                className={i === 0 ? "col-span-2 md:row-span-2" : ""}
+              >
+                <figure
+                  className={i === 0 ? "md:flex md:h-full md:flex-col" : ""}
+                >
+                  <div
+                    className={
+                      "group relative overflow-hidden rounded-2xl bg-parchment " +
+                      (i === 0 ? "aspect-[2/3] md:aspect-[3/4]" : "aspect-[2/3]")
+                    }
+                  >
+                    <img
+                      src={IMG(art.file)}
+                      alt={art.alt}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.04]"
+                    />
+                  </div>
+                  <figcaption className="mt-4 flex items-baseline gap-3">
+                    <span className="font-sans text-[10px] tracking-[0.2em] text-muted-foreground/60">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="font-sans text-[11px] leading-relaxed tracking-[0.04em] text-muted-foreground">
+                      {art.caption}
+                    </span>
+                  </figcaption>
+                </figure>
+              </FadeIn>
             ))}
           </div>
         </div>
