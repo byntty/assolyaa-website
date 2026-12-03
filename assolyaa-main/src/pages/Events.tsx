@@ -107,7 +107,7 @@ export default function Events() {
       </section>
 
       {/* ─── Formats ─── */}
-      <section className="px-6 py-20 lg:px-12">
+      <section className="px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <h2 className="font-serif text-3xl font-light text-foreground md:text-5xl">
@@ -149,7 +149,7 @@ export default function Events() {
       </section>
 
       {/* ─── How it looks ─── */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex items-end justify-between gap-6">
@@ -204,7 +204,7 @@ export default function Events() {
       </section>
 
       {/* ─── Event types ─── */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex items-center gap-6">
@@ -234,7 +234,7 @@ export default function Events() {
       </section>
 
       {/* ─── Pricing and gift ─── */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex items-center gap-6">

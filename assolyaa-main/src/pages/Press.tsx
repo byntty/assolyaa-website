@@ -828,7 +828,7 @@ export default function Press() {
       </section>
 
       {/* Reach Stats */}
-      <section className="px-6 pb-20 lg:px-12">
+      <section className="px-6 pb-14 md:pb-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-px bg-border/40 sm:grid-cols-3">
             {reachStats.map((stat, i) => (
@@ -848,7 +848,7 @@ export default function Press() {
       </section>
 
       {/* Media trajectory */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -883,7 +883,7 @@ export default function Press() {
       </section>
 
       {/* Top publications */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -946,7 +946,7 @@ export default function Press() {
       </section>
 
       {/* Star Cases */}
-      <section className="bg-charcoal px-6 py-24 lg:px-12">
+      <section className="bg-charcoal px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-ivory/50">
@@ -988,7 +988,7 @@ export default function Press() {
       </section>
 
       {/* National Media */}
-      <section className="px-6 py-24 lg:px-12">
+      <section className="px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -1088,7 +1088,7 @@ export default function Press() {
       </section>
 
       {/* Full chronological index */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -1143,7 +1143,7 @@ export default function Press() {
       </section>
 
       {/* Key Moments Timeline */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -1189,7 +1189,7 @@ export default function Press() {
       </section>
 
       {/* Quote */}
-      <section className="bg-charcoal px-6 py-24 lg:px-12">
+      <section className="bg-charcoal px-6 py-14 md:py-24 lg:px-12">
         <FadeIn>
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="font-serif text-3xl font-light italic leading-relaxed text-ivory md:text-5xl">

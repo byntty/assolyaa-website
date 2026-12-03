@@ -51,7 +51,7 @@ export default function Contact() {
       </section>
 
       {/* Info */}
-      <section className="px-6 pb-24 lg:px-12">
+      <section className="px-6 pb-14 md:pb-24 lg:px-12">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
           {/* Messengers */}
           <FadeIn className="lg:col-span-7">

@@ -240,7 +240,7 @@ export default function Studio() {
       </section>
 
       {/* ─── Направления ─── */}
-      <section id="education" className="px-6 py-20 lg:px-12">
+      <section id="education" className="px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <h2 className="font-serif text-3xl font-light text-foreground md:text-5xl">

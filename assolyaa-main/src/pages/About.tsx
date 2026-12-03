@@ -205,7 +205,7 @@ export default function About() {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative pt-32 pb-20">
+      <section className="relative pt-32 pb-14 md:pb-20">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-12">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <FadeIn>
@@ -271,7 +271,7 @@ export default function About() {
       </section>
 
       {/* Biography */}
-      <section className="px-6 py-24 lg:px-12">
+      <section className="px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             <FadeIn className="lg:col-span-4">
@@ -339,7 +339,7 @@ export default function About() {
       </section>
 
       {/* KilemArt */}
-      <section className="bg-charcoal px-6 py-24 lg:px-12">
+      <section className="bg-charcoal px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             <FadeIn className="lg:col-span-4">
@@ -412,7 +412,7 @@ export default function About() {
       </section>
 
       {/* Signature series */}
-      <section className="px-6 py-24 lg:px-12">
+      <section className="px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -466,7 +466,7 @@ export default function About() {
       </section>
 
       {/* Career timeline */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -510,7 +510,7 @@ export default function About() {
       </section>
 
       {/* Education */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -545,7 +545,7 @@ export default function About() {
       </section>
 
       {/* Awards */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -578,7 +578,7 @@ export default function About() {
       </section>
 
       {/* Exhibitions geography */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -614,7 +614,7 @@ export default function About() {
       </section>
 
       {/* Mission */}
-      <section className="bg-charcoal px-6 py-24 lg:px-12">
+      <section className="bg-charcoal px-6 py-14 md:py-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
             <FadeIn className="lg:col-span-4">

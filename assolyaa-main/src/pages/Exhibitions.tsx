@@ -165,7 +165,7 @@ export default function Exhibitions() {
       </section>
 
       {/* ─── Upcoming ─── */}
-      <section className="px-6 py-16 lg:px-12">
+      <section className="px-6 py-14 md:py-16 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex items-baseline justify-between gap-4 pb-5">
@@ -229,7 +229,7 @@ export default function Exhibitions() {
       </section>
 
       {/* ─── Past ─── */}
-      <section className="px-6 py-16 lg:px-12">
+      <section className="px-6 py-14 md:py-16 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex items-baseline justify-between gap-4 border-b border-ivory/15 pb-5">
@@ -279,7 +279,7 @@ export default function Exhibitions() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section className="px-6 pb-24 lg:px-12">
+      <section className="px-6 pb-14 md:pb-24 lg:px-12">
         <FadeIn>
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-serif text-3xl font-light text-ivory md:text-5xl">

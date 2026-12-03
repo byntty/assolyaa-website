@@ -181,7 +181,7 @@ export default function Order() {
       </section>
 
       {/* ─── Waiting list ─── */}
-      <section className="px-6 pb-14 pt-24 md:pb-24 lg:px-12">
+      <section className="px-6 pb-14 pt-14 md:pt-24 md:pb-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex flex-wrap items-end justify-between gap-8">
@@ -450,7 +450,7 @@ export default function Order() {
       </section>
 
       {/* ─── CTA ─── */}
-      <section id="contact" className="scroll-mt-24 px-6 pb-24 lg:px-12">
+      <section id="contact" className="scroll-mt-24 px-6 pb-14 md:pb-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn delay={0.08}>
             <div className="mx-auto mt-16 max-w-3xl text-center">

@@ -108,7 +108,7 @@ export default function Posters() {
       </section>
 
       {/* Catalogue */}
-      <section className="px-6 pb-24 lg:px-12">
+      <section className="px-6 pb-14 md:pb-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-2 gap-x-4 gap-y-10 md:gap-x-6 lg:grid-cols-3 lg:gap-x-8">
             {posters.map((poster, i) => (

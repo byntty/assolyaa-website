@@ -83,7 +83,7 @@ export default function Gallery() {
       </section>
 
       {/* Grid — two columns on phones, three from lg */}
-      <section className="px-6 pb-24 lg:px-12">
+      <section className="px-6 pb-14 md:pb-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           {/* Re-keyed on the sort so each set fades in without waiting on an
               exit animation that a backgrounded tab would never finish. */}

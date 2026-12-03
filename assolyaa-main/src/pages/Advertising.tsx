@@ -406,7 +406,7 @@ function Chapter({
   return (
     <section
       id={id}
-      className={`${SCROLL_MARGIN} border-t px-6 py-20 md:px-10 md:py-28 lg:px-16 ${
+      className={`${SCROLL_MARGIN} border-t px-6 py-14 md:px-10 md:py-28 lg:px-16 ${
         dark
           ? "border-ivory/15 bg-charcoal text-ivory"
           : "border-border/70 bg-background"
@@ -1039,7 +1039,7 @@ export default function Advertising() {
       {/* 08 — Contact */}
       <section
         id="contact"
-        className={`${SCROLL_MARGIN} border-t border-ivory/15 bg-charcoal px-6 py-20 text-ivory md:px-10 md:py-28 lg:px-16`}
+        className={`${SCROLL_MARGIN} border-t border-ivory/15 bg-charcoal px-6 py-14 text-ivory md:px-10 md:py-28 lg:px-16`}
       >
         <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-16">
           <FadeIn className="lg:col-span-7">

@@ -32,7 +32,7 @@ export default function Landing() {
       </h1>
 
       {/* ─── Section cards ─── */}
-      <section className="px-6 pt-28 pb-20 lg:px-12 lg:pt-32">
+      <section className="px-6 pt-28 pb-14 md:pb-20 lg:px-12 lg:pt-32">
         <div className="mx-auto max-w-[1400px]">
           {/* Profiles sit right above the cards */}
           <div className="mb-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-b border-border/50 pb-6">
@@ -84,7 +84,7 @@ export default function Landing() {
       </section>
 
       {/* ─── Contacts Block ─── */}
-      <section className="border-t border-border/50 px-6 py-24 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-24 lg:px-12">
         <FadeIn>
           <div className="mx-auto max-w-3xl text-center">
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
