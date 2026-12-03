@@ -176,7 +176,7 @@ export default function Order() {
       </section>
 
       {/* ─── Waiting list ─── */}
-      <section className="px-6 py-24 lg:px-12">
+      <section className="px-6 pb-14 pt-24 md:pb-24 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <div className="flex flex-wrap items-end justify-between gap-8">
@@ -227,7 +227,7 @@ export default function Order() {
       {/* ─── Portfolio ─── */}
       <section
         id="portfolio"
-        className="border-t border-border/50 px-6 py-20 lg:px-12"
+        className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12"
       >
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
@@ -285,7 +285,7 @@ export default function Order() {
       {/* ─── Process ─── */}
       <section
         id="process"
-        className="border-t border-border/50 px-6 py-20 lg:px-12"
+        className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12"
       >
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
@@ -297,7 +297,12 @@ export default function Order() {
           <div className="mt-10 max-w-3xl">
             {orderSteps.map((step, i) => (
               <FadeIn key={step.number} delay={i * 0.05}>
-                <div className="flex items-start gap-6 border-b border-border/40 py-6">
+                <div
+                  className={
+                    "flex items-start gap-6 py-6" +
+                    (i < orderSteps.length - 1 ? " border-b border-border/40" : "")
+                  }
+                >
                   <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-secondary font-serif text-lg font-light text-foreground">
                     {step.number}
                   </span>
@@ -317,7 +322,7 @@ export default function Order() {
       </section>
 
       {/* ─── Pricing ─── */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <h2 className="font-serif text-3xl font-light text-foreground md:text-5xl">
