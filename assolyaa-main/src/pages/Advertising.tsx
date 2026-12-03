@@ -21,7 +21,6 @@ const eyebrowLight =
 
 const chapters = [
   { id: "profile", label: "Профиль" },
-  { id: "portfolio", label: "Портфолио" },
   { id: "cases", label: "Кейсы" },
   { id: "auto", label: "Авто" },
   { id: "posts", label: "Посты" },
@@ -97,49 +96,6 @@ const cases: CaseItem[] = [
 
 const celebrities =
   "Джеки Чан · Дженнифер Лопес · Николь Шерзингер · Кэрри Хилсон · Тимбэлэнд · Энрике Иглесиас · Димаш · М. Шайдоров";
-
-const artworks = [
-  {
-    file: "collab-art-01.png",
-    alt: "Портрет на ковре — авторская работа Ассоль",
-    caption: "Портрет на ковре",
-  },
-  {
-    file: "collab-art-03.png",
-    alt: "Портрет женщины, написанный на ковре вручную",
-    caption: "Женский портрет",
-  },
-  {
-    file: "collab-art-02.png",
-    alt: "Портрет мужчины на ковре с фирменным орнаментом",
-    caption: "Мужской портрет с орнаментом",
-  },
-  {
-    file: "collab-art-05.png",
-    alt: "Картина на ковре: барс",
-    caption: "Барс",
-  },
-  {
-    file: "collab-art-04.png",
-    alt: "Картина на ковре: самец оленя",
-    caption: "Олень",
-  },
-  {
-    file: "collab-art-07.png",
-    alt: "Портрет Елены Рыбакиной на ковре",
-    caption: "Портрет - Елена Рыбакина",
-  },
-  {
-    file: "collab-art-06.png",
-    alt: "Пейзаж, написанный на ковре",
-    caption: "Пейзаж",
-  },
-  {
-    file: "collab-art-08.jpg",
-    alt: "Портрет Михаила Шайдарова на ковре в раме",
-    caption: "Портрет - Михаил Шайдаров",
-  },
-];
 
 const carCase = [
   { file: "collab-cars-03.jpg", alt: "Коллаборация с автомобильным брендом" },
@@ -702,40 +658,10 @@ export default function Advertising() {
         </div>
       </Chapter>
 
-      {/* 02 — Portfolio */}
-      <Chapter
-        id="portfolio"
-        index="02"
-        label="Портфолио"
-        title="Примеры работ, написанных на ковре вручную"
-        intro="Серии «Женщины Великой степи», Qazaq Content и Modern Nomads; авторские картины на заказ для компаний, брендов и частных клиентов."
-      >
-        <div className="grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-4 md:gap-x-6">
-          {artworks.map((art, i) => (
-            <FadeIn
-              key={art.file}
-              delay={(i % 4) * 0.06}
-              className={i === 0 ? "col-span-2 md:row-span-2" : ""}
-            >
-              <Figure
-                src={IMG(art.file)}
-                alt={art.alt}
-                caption={art.caption}
-                index={String(i + 1).padStart(2, "0")}
-                aspect={
-                  i === 0 ? "aspect-[2/3] md:aspect-[3/4]" : "aspect-[2/3]"
-                }
-                className={i === 0 ? "md:flex md:h-full md:flex-col" : ""}
-              />
-            </FadeIn>
-          ))}
-        </div>
-      </Chapter>
-
-      {/* 03 — Cases (accordion) */}
+      {/* 02 — Cases (accordion) */}
       <Chapter
         id="cases"
-        index="03"
+        index="02"
         label="Кейсы"
         title="Мировое признание и вирусные инфоповоды"
         intro="Мастер ситуативного контента: публикации на праздники, крупные события, концерты и фильмы. Откройте кейс, чтобы увидеть детали и охваты."
@@ -812,10 +738,10 @@ export default function Advertising() {
         </FadeIn>
       </Chapter>
 
-      {/* 04 — Automotive */}
+      {/* 03 — Automotive */}
       <Chapter
         id="auto"
-        index="04"
+        index="03"
         label="Авто"
         title="Коллаборации с автомобильными брендами"
         intro="Арт на капоте автомобиля, коллаборация с автоблогером Тимуром, розыгрыш нового KIA Sportage, футбольный арт Месси и Роналду — нативная интеграция в контексте ЧМ-2026."
@@ -876,10 +802,10 @@ export default function Advertising() {
         </FadeIn>
       </Chapter>
 
-      {/* 05 — Posts wall */}
+      {/* 04 — Posts wall */}
       <Chapter
         id="posts"
-        index="05"
+        index="04"
         label="Посты"
         title="Каждая картина превращается в инфоповод"
         intro="Публикации и сюжеты: подарки звёздам, бренд-интеграции, вирусные запуски. Прокрутите подборку, чтобы увидеть все."
@@ -909,10 +835,10 @@ export default function Advertising() {
         </SnapStrip>
       </Chapter>
 
-      {/* 06 — Brands */}
+      {/* 05 — Brands */}
       <Chapter
         id="brands"
-        index="06"
+        index="05"
         label="Бренды"
         title="Selected brand collaborations"
         intro="Проекты с международными и казахстанскими брендами: интеграции, арт-объекты, активации и кампании."
@@ -941,10 +867,10 @@ export default function Advertising() {
         </div>
       </Chapter>
 
-      {/* 07 — Numbers */}
+      {/* 06 — Numbers */}
       <Chapter
         id="numbers"
-        index="07"
+        index="06"
         label="Статистика"
         title="Общий охват и вовлечённость за 30 дней"
         intro="Instagram и TikTok: просмотры, прирост и портрет аудитории по полу, возрасту и географии."
@@ -1056,10 +982,10 @@ export default function Advertising() {
         </div>
       </Chapter>
 
-      {/* 08 — Press */}
+      {/* 07 — Press */}
       <Chapter
         id="press"
-        index="08"
+        index="07"
         label="Пресса"
         title="Казахстан в мировых трендах TikTok"
         intro="Художница Assolya представила страну в списке The Discover List 2026 — публикации в международной и национальной прессе."
@@ -1110,7 +1036,7 @@ export default function Advertising() {
         </div>
       </Chapter>
 
-      {/* 09 — Contact */}
+      {/* 08 — Contact */}
       <section
         id="contact"
         className={`${SCROLL_MARGIN} border-t border-ivory/15 bg-charcoal px-6 py-20 text-ivory md:px-10 md:py-28 lg:px-16`}
