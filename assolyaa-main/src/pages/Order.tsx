@@ -76,9 +76,9 @@ const included = [
 /* Portfolio of hand-painted carpet works (moved here from the advertising page). */
 const portfolioWorks = [
   {
-    file: "collab-art-01.jpg",
-    alt: "Портрет на ковре — авторская работа Ассоль",
-    caption: "Портрет на ковре",
+    file: "collab-art-09.jpg",
+    alt: "Женский портрет на ковре с орнаментом — авторская работа Ассоль",
+    caption: "Женский портрет с орнаментом",
   },
   {
     file: "collab-art-03.jpg",
@@ -114,6 +114,11 @@ const portfolioWorks = [
     file: "collab-art-08.jpg",
     alt: "Портрет Михаила Шайдарова на ковре в раме",
     caption: "Портрет - Михаил Шайдаров",
+  },
+  {
+    file: "collab-art-01.jpg",
+    alt: "Портрет на ковре — авторская работа Ассоль",
+    caption: "Портрет на ковре",
   },
 ];
 
