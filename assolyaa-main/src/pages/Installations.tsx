@@ -77,7 +77,7 @@ export default function Installations() {
       </section>
 
       {/* Directions */}
-      <section className="px-6 py-20 lg:px-12">
+      <section className="px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -110,7 +110,7 @@ export default function Installations() {
       </section>
 
       {/* Projects */}
-      <section className="border-t border-border/50 px-6 py-20 lg:px-12">
+      <section className="border-t border-border/50 px-6 py-14 md:py-20 lg:px-12">
         <div className="mx-auto max-w-[1400px]">
           <FadeIn>
             <p className="font-sans text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
@@ -139,7 +139,7 @@ export default function Installations() {
       </section>
 
       {/* CTA */}
-      <section className="bg-charcoal px-6 py-24 lg:px-12">
+      <section className="bg-charcoal px-6 py-14 md:py-24 lg:px-12">
         <FadeIn>
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-serif text-3xl font-light text-ivory md:text-5xl">
